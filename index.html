@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Ohpatlani</title>
+<meta name="claude:search" content="Página de presentación de Ohpatlani, una app mexicana para moverse en bici, a pie, en patineta y más, con dos ajolotes de mascota. Muestra un canal ilustrado de Xochimilco que se limpia al mover una barra de kilómetros, pantallas de la app, stickers y enlaces al aviso de privacidad. También: landing page, sitio web de app.">
+<meta name="description" content="El tablero mexicano para volar en bici, a pie o en patineta. Se maneja con la voz y cada kilómetro tuyo limpia un canal de Xochimilco.">
+<meta property="og:title" content="Ohpatlani"><meta property="og:description" content="Cada kilómetro tuyo limpia un canal de Xochimilco."><meta property="og:image" content="https://institutoquimera.mx/ohpatlani/img/canal5.webp">
+<link rel="icon" href="img/na.webp"><link rel="stylesheet" href="estilo.css"></head><body>
+<style>
+.cielo{background:#70c4ee;color:#06222f;transition:background .7s,color .7s}.noche-ya .cielo{background:#0b1238;color:#fff}
+nav{display:flex;gap:2px 18px;align-items:center;flex-wrap:wrap;padding:14px max(5vw,18px);max-width:1290px;margin:auto}
+nav b{font-size:24px;font-weight:600;margin-right:auto}@media(max-width:480px){nav b{flex:1 0 100%}}nav a{padding:10px 0;font-size:16px;text-decoration:none}nav a:hover{text-decoration:underline}
+.inicio{padding:clamp(14px,3vw,36px) max(5vw,18px) 20px;max-width:1290px;margin:auto}
+h1{font-size:clamp(38px,7vw,72px);max-width:13ch}.inicio p{font-size:clamp(18px,2.2vw,22px);max-width:44ch;margin:.7em 0 0}
+.canal{position:relative;height:clamp(380px,58vw,740px);overflow:hidden;background:#0b6e8e}
+.canal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;opacity:0;transition:opacity .7s}.canal img.ve{opacity:1}
+.mando{background:var(--agua);padding:22px max(5vw,18px) 34px}.mando>div{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:end}
+.mando label{font-size:19px;font-weight:600}.mando output{font-size:clamp(32px,6vw,52px);font-weight:600;line-height:1;color:var(--flor);text-align:right}
+.mando input{grid-column:1/-1;width:100%;height:44px;accent-color:var(--flor)}.mando p{grid-column:1/-1;margin:0;min-height:3.1em}
+</style>
+<header class="cielo"><nav><b>Ohpatlani</b><a href="#que-hace">Qué hace</a><a href="#ajolotes">Los ajolotes</a><a href="privacidad.html">Privacidad</a></nav>
+<div class="inicio"><h1>Cada kilómetro tuyo limpia un canal</h1><p>Ohpatlani es el tablero mexicano para volar en bici, a pie o en patineta. Te escucha, te cuida y te hace reír. Pronto en Google Play.</p></div></header>
+<main>
+<div class="canal" id="canal" role="img" aria-label="Canal de Xochimilco ilustrado que se aclara con los kilómetros"></div>
+<div class="mando"><div><label for="km">Mueve la barra y mira tu canal</label><output id="cuanto" for="km">110 km</output><input id="km" type="range" min="0" max="6" step="1" value="4"><p id="dato"></p></div></div>
+
+<style>
+#que-hace{background:linear-gradient(var(--agua),#084a62)}.par{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.telefonos{display:flex;gap:5%;justify-content:center}.telefonos img{width:46%;max-width:270px;border-radius:26px;box-shadow:0 14px 0 #052836}.telefonos img+img{margin-top:54px}
+dl{margin:26px 0 0;display:grid;gap:20px}dt{font-weight:600;font-size:21px}dd{margin:2px 0 0;color:var(--suave);max-width:52ch}
+@media(max-width:760px){.par{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="banda" id="que-hace"><div class="dentro par"><div><h2>Un tablero que se maneja con la voz</h2><dl>
+<div><dt>Manos en el manubrio</dt><dd>Di «Ohpatlani, llévame a casa» o «cuánto llevo». También te avisa si vas muy rápido o si ya toca tomar agua.</dd></div>
+<div><dt>Para todo lo que te mueve</dt><dd>Caminar, correr, bici, patineta, patines, scooter, silla de ruedas, moto, auto y transporte público.</dd></div>
+<div><dt>Te enseña</dt><dd>Qué cambio usar en la subida, lecciones para empezar en cada vehículo y qué equipo de protección llevar.</dd></div>
+<div><dt>Avisa que ya llegaste</dt><dd>Prepara el mensaje de WhatsApp para quien te espera. Tú solo lo mandas.</dd></div></dl></div>
+<div class="telefonos"><img src="img/bici.webp" alt="Tablero de bici: 18.4 kilómetros por hora, inclinación, cambios y distancia" width="780" height="1640"><img src="img/sendero.webp" alt="Tablero para caminar, con ritmo, distancia y recordatorio de agua" width="780" height="1640"></div></div></section>
+
+<style>
+#ajolotes{background:#084a62}.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:34px;border-radius:30px;overflow:hidden}.dos div{padding:clamp(18px,4vw,44px)}
+.dos img{height:clamp(150px,26vw,300px);width:auto;margin:0 auto 18px}.dia{background:#bfe6f2;color:#06222f}.noche{background:#101a4a}.dos p{margin-bottom:0}
+@media(max-width:560px){.dos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="banda" id="ajolotes"><div class="dentro"><h2>Dos ajolotes te acompañan por turnos</h2><p>Se cansan si no tomas agua, cuentan chistes malos y contestan cada «¿ya llegamos?».</p>
+<div class="dos"><div class="dia"><img src="img/ona.webp" alt="Chipehua Óol, ajolote oscuro, sonriendo"><h3>Chipehua Óol, de día</h3><p>Oscuro como los ajolotes silvestres. Su nombre junta náhuatl y maya, y lo entendemos como «espíritu puro».</p></div>
+<div class="noche"><img src="img/na.webp" alt="Xibalbá, ajolote rosa de branquias rojas, sonriendo"><h3>Xibalbá, de noche</h3><p>Leucístico, claro y de branquias rojas, para verlo bien en lo oscuro. Lleva el nombre del inframundo maya.</p></div></div></div></section>
+
+<style>
+#compartir{background:linear-gradient(#084a62,var(--hondo))}.postal{border-radius:24px;max-width:330px;margin:auto;transform:rotate(-2.5deg)}
+.pegas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;max-width:440px}
+</style>
+<section class="banda" id="compartir"><div class="dentro par"><img class="postal" src="img/postal.webp" alt="Postal de un vuelo de 12.4 kilómetros con la frase: Volé 12 km y solo me quejé 8" width="780" height="976"><div><h2>Hecha para presumirla</h2><p>Al terminar, tu ajolote te da una postal. También puedes retar a tus amigos: gana la distancia, nunca la velocidad.</p><p>Y trae 15 stickers para WhatsApp.</p><div class="pegas" id="pegas"></div></div></div></section>
+
+<style>
+#cuida{background:#ffb02e;color:#241500}#cuida ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px 40px;padding:0;margin:28px 0 0;list-style:none}#cuida b{display:block;font-weight:600;font-size:21px}
+footer{padding:44px max(5vw,18px) 60px}footer .dentro{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:baseline}footer p{flex:1 1 300px;margin:0;color:var(--suave)}footer a{padding:10px 0}
+</style>
+<section class="banda" id="cuida"><div class="dentro"><h2>Tus datos se quedan en tu celular</h2><ul><li><b>Sin cuenta</b>No pide registrarte ni crear contraseñas.</li><li><b>Sin anuncios</b>No hay publicidad ni rastreadores.</li><li><b>Sin servidor nuestro</b>Tus vuelos, tu peso y tu ruta no llegan a nosotros. En el <a href="privacidad.html">aviso de privacidad</a> decimos qué servicios de mapas y voz se usan.</li></ul></div></section>
+<section class="banda" style="background:var(--hondo)"><div class="dentro"><h2>El canal es un juego. Los ajolotes, no.</h2><p>El ajolote de Xochimilco está en peligro crítico de extinción en la naturaleza. El Instituto de Biología de la UNAM tiene una campaña para ayudarlo. Ohpatlani no recibe nada de esos donativos.</p><p><a href="https://www.ib.unam.mx/ib/adopta-axolotl/">Conoce AdoptAxolotl, de la UNAM</a></p></div></section>
+</main>
+<footer style="background:#041f2c"><div class="dentro"><p>Ohpatlani es un proyecto de Instituto Quimera, hecho en Puebla, México.</p><a href="https://quimerac3.github.io/">Instituto Quimera</a><a href="privacidad.html">Aviso de privacidad</a><a href="mailto:contacto@tezcapp.com">contacto@tezcapp.com</a></div></footer>
+<script>{
+const E=[['0 km','Así empieza: turbio y con basura. Lo bueno es que nunca se vuelve a ensuciar, porque descansar no se castiga.'],['6 km','Se fue la basura y ya hay plantas. Ahí pegan sus huevos los ajolotes.'],['25 km','Llegó el primer ajolotito, y los ahuejotes sostienen la orilla con sus raíces.'],['60 km','Mariposas de día, luciérnagas de noche y una chinampa con cempasúchil.'],['110 km','El agua ya está clara. Hay acociles en el fondo y pasa una trajinera.'],['270 km','Más ajolotitos, y una garza que viene donde el agua le da de comer.'],['500 km','Noche de fiesta: el canal brilla gracias a ti.']];
+const c=document.getElementById('canal'),r=document.getElementById('km');
+c.innerHTML=E.map((_,i)=>`<img src="img/canal${i}.webp" alt="" ${i==4?'class="ve"':''}>`).join('');
+const v=()=>{const n=+r.value;[...c.children].forEach((x,i)=>x.classList.toggle('ve',i==n));document.body.classList.toggle('noche-ya',n==6);document.getElementById('cuanto').textContent=E[n][0];document.getElementById('dato').textContent=E[n][1];r.setAttribute('aria-valuetext',E[n][0])};
+r.addEventListener('input',v);v();
+document.getElementById('pegas').innerHTML=[[1,'¡A volar!'],[8,'Yo no fui'],[3,'¿Ya llegamos?'],[5,'Me rindo…'],[2,'¡Ya llegué!'],[10,'¡Te reto!']].map(([n,t])=>`<img src="img/s${n}.webp" alt="Sticker: ${t}" width="320" height="320">`).join('');
+}</script></body></html>

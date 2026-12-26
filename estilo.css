@@ -1,0 +1,9 @@
+@font-face{font-family:Saira;src:url(img/saira-regular.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:Saira;src:url(img/saira-semibold.ttf);font-weight:600;font-display:swap}
+:root{color-scheme:dark;--hondo:#062c3d;--agua:#0a5a75;--claro:#e9fbff;--suave:#b6dfea;--flor:#ffb02e;--rosa:#ff9bb3}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:20px;scroll-behavior:smooth}
+body{margin:0;background:var(--hondo);color:var(--claro);font:17px/1.55 Saira,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;line-height:1.08;margin:0;text-wrap:balance}h2{font-size:clamp(30px,5vw,46px)}h3{font-size:22px}p{margin:.6em 0;max-width:62ch}
+a{color:inherit}img{max-width:100%;height:auto;display:block}a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--flor);outline-offset:3px}
+.banda{padding:clamp(48px,7vw,96px) max(5vw,18px)}.dentro{max-width:1180px;margin:auto}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
