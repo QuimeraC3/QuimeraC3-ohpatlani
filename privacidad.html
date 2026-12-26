@@ -18,16 +18,17 @@ body{background:#fff;color:#0b1a21}:root{color-scheme:light}header{background:va
 <p>Nosotros no recibimos nada de esto.</p>
 <h2>La parvada: compartir tu lugar con tu grupo</h2><ul>
 <li><b>Es opcional y empieza apagada.</b> Tú la activas, eliges por cuánto tiempo y la apagas cuando quieras.</li>
-<li><b>Qué se comparte:</b> tu apodo, tu ubicación, velocidad, distancia del vuelo y los avisos que mandes, como «Espérenme».</li>
+<li><b>Qué se comparte:</b> tu apodo, tu ubicación, velocidad, distancia del vuelo y los mensajes que escribas o dictes.</li>
 <li><b>Quién lo ve:</b> solo quienes tienen la invitación de tu parvada. Compártela únicamente con personas de confianza.</li>
 <li><b>Va cifrado de celular a celular.</b> Se guarda en Firebase, de Google, pero ni Google ni nosotros tenemos la llave para leerlo. Firebase sí ve un número al azar que identifica a tu app, la hora y la dirección IP de tu conexión.</li>
-<li><b>Cuánto dura:</b> solo se guarda tu último lugar, no tu recorrido. Se borra al dejar de compartir. Si desinstalas la app sin apagarla, o te quedas sin internet, puede quedar guardado, cifrado; los demás dejan de verlo a los 30 minutos.</li></ul>
+<li><b>Cuánto dura:</b> solo se guarda tu último lugar, no tu recorrido, y se borra al dejar de compartir. De tus mensajes se guardan los últimos 20 y se muestran durante 24 horas; se borran al salir de la parvada. Si desinstalas la app sin salir, o te quedas sin internet, pueden quedar guardados, cifrados; los demás dejan de ver tu lugar a los 30 minutos.</li>
+<li><b>Respeto:</b> puedes dejar de ver a cualquier persona y reportar un mensaje ofensivo desde Mi parvada, tocando su nombre.</li></ul>
 <h2>Servicios externos</h2><p>Como cualquier página de internet, estos servicios también ven la dirección IP de tu conexión.</p>
 <table><thead><tr><th>Servicio</th><th>Para qué</th><th>Qué recibe</th></tr></thead><tbody>
 <tr><td>OpenStreetMap</td><td>Dibujar el mapa y buscar direcciones</td><td>La zona que ves, lo que buscas y, para decirte dónde estás, tu ubicación</td></tr>
 <tr><td>routing.openstreetmap.de</td><td>Calcular rutas</td><td>El punto de salida y el destino</td></tr>
 <tr><td>Overpass (overpass-api.de y private.coffee)</td><td>Líneas y estaciones del transporte público</td><td>La ciudad o zona aproximada</td></tr>
-<tr><td>Firebase, de Google</td><td>La parvada, solo si la usas</td><td>Tu lugar y tus avisos cifrados, un número al azar y la hora</td></tr>
+<tr><td>Firebase, de Google</td><td>La parvada, solo si la usas</td><td>Tu lugar y tus mensajes cifrados, un número al azar y la hora</td></tr>
 <tr><td>Open-Meteo</td><td>Clima, calidad del aire y altura del camino</td><td>Tu ubicación y puntos de tu ruta</td></tr>
 <tr><td>Reconocimiento de voz de tu celular, normalmente de Google</td><td>Entender lo que le dices</td><td>El sonido mientras la app escucha. Puede procesarse en internet, según tu celular</td></tr>
 </tbody></table>
