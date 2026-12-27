@@ -1,9 +1,10 @@
 <!DOCTYPE html>
 <html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
-<title>Ohpatlani</title>
+<title>Ohpatlani: tu consola de mando para volar en bici, a pie y sobre ruedas</title>
+<link rel="canonical" href="https://ohpatlani.institutoquimera.mx/">
 <meta name="claude:search" content="Página de presentación de Ohpatlani, una app mexicana para moverse en bici, a pie, en patineta y más, con dos ajolotes de mascota. Muestra un canal ilustrado de Xochimilco que se limpia al mover una barra de kilómetros, pantallas de la app, stickers y enlaces al aviso de privacidad. También: landing page, sitio web de app.">
-<meta name="description" content="El tablero mexicano para volar en bici, a pie o en patineta. Se maneja con la voz y cada kilómetro tuyo limpia un canal de Xochimilco.">
-<meta property="og:title" content="Ohpatlani"><meta property="og:description" content="Cada kilómetro tuyo limpia un canal de Xochimilco."><meta property="og:image" content="https://quimerac3.github.io/QuimeraC3-ohpatlani/img/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website">
+<meta name="description" content="Tu consola de mando para volar en bici, en patineta, a pie y en casi todo lo que tenga ruedas. Creada en México. Te escucha, te cuida y te hace reír.">
+<meta property="og:title" content="Ohpatlani"><meta property="og:description" content="Tu consola de mando para volar en bici, a pie y en casi todo lo que tenga ruedas. Cada kilómetro tuyo limpia un canal de Xochimilco."><meta property="og:image" content="https://ohpatlani.institutoquimera.mx/img/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta property="og:url" content="https://ohpatlani.institutoquimera.mx/"><meta property="og:locale" content="es_MX">
 <link rel="icon" href="img/na.webp"><link rel="stylesheet" href="estilo.css"></head><body>
 <style>
 .cielo{background:#70c4ee;color:#06222f;transition:background .7s,color .7s}.noche-ya .cielo{background:#0b1238;color:#fff}
@@ -17,8 +18,8 @@ h1{font-size:clamp(38px,7vw,72px);max-width:13ch}.inicio p{font-size:clamp(18px,
 .mando label{font-size:19px;font-weight:600}.mando output{font-size:clamp(32px,6vw,52px);font-weight:600;line-height:1;color:var(--flor);text-align:right}
 .mando input{grid-column:1/-1;width:100%;height:44px;accent-color:var(--flor)}.mando p{grid-column:1/-1;margin:0;min-height:3.1em}
 </style>
-<header class="cielo"><nav><b>Ohpatlani</b><a href="#que-hace">Qué hace</a><a href="#ajolotes">Los ajolotes</a><a href="privacidad.html">Privacidad</a></nav>
-<div class="inicio"><h1>Cada kilómetro tuyo limpia un canal</h1><p>Ohpatlani es el tablero mexicano para volar en bici, a pie o en patineta. Te escucha, te cuida y te hace reír. Pronto en Google Play.</p></div></header>
+<header class="cielo"><nav><b>Ohpatlani</b><a href="#que-hace">Qué hace</a><a href="#parvada">Tu parvada</a><a href="#ajolotes">Los ajolotes</a><a href="privacidad.html">Privacidad</a></nav>
+<div class="inicio"><h1>Cada kilómetro tuyo limpia un canal</h1><p>Ohpatlani es tu consola de mando para volar en bici, en patineta, a pie y en casi todo lo que tenga ruedas. Creada en México, te escucha, te cuida y te hace reír. Pronto en Google Play.</p></div></header>
 <main>
 <div class="canal" id="canal" role="img" aria-label="Canal de Xochimilco ilustrado que se aclara con los kilómetros"></div>
 <div class="mando"><div><label for="km">Mueve la barra y mira tu canal</label><output id="cuanto" for="km">110 km</output><input id="km" type="range" min="0" max="6" step="1" value="4"><p id="dato"></p></div></div>
@@ -33,11 +34,29 @@ dl{margin:26px 0 0;display:grid;gap:20px}dt{font-weight:600;font-size:21px}dd{ma
 <div><dt>Manos en el manubrio</dt><dd>Di «Ohpatlani, llévame a casa» o «cuánto llevo». También te avisa si vas muy rápido o si ya toca tomar agua.</dd></div>
 <div><dt>Para todo lo que te mueve</dt><dd>Caminar, correr, bici, patineta, patines, scooter, silla de ruedas, moto, auto y transporte público.</dd></div>
 <div><dt>Te enseña</dt><dd>Qué cambio usar en la subida, lecciones para empezar en cada vehículo y qué equipo de protección llevar.</dd></div>
-<div><dt>Avisa que ya llegaste</dt><dd>Prepara el mensaje de WhatsApp para quien te espera. Tú solo lo mandas.</dd></div></dl></div>
-<div class="telefonos"><img src="img/bici.webp" alt="Tablero de bici: 18.4 kilómetros por hora, inclinación, cambios y distancia" width="780" height="1640"><img src="img/sendero.webp" alt="Tablero para caminar, con ritmo, distancia y recordatorio de agua" width="780" height="1640"></div></div></section>
+<div><dt>Avisa que ya llegaste</dt><dd>Prepara el mensaje de WhatsApp para quien te espera. Tú solo lo mandas.</dd></div>
+<div><dt>Habla español e inglés</dt><dd>Cambias de idioma cuando quieras, también para darle órdenes.</dd></div></dl></div>
+<div class="telefonos"><img src="img/bici.webp" alt="Tablero de bici: velocidad, estrella y cambio sugeridos, distancia, tiempo y botón de S.O.S." width="780" height="1640"><img src="img/sendero.webp" alt="Tablero para caminar, con ritmo, distancia y recordatorio de agua" width="780" height="1640"></div></div></section>
 
 <style>
-#ajolotes{background:#084a62}.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:34px;border-radius:30px;overflow:hidden}.dos div{padding:clamp(18px,4vw,44px)}
+#parvada{background:#084a62}#parvada .telefonos{order:-1}#tiempo{background:#0a5a75}
+@media(max-width:760px){#parvada .telefonos{order:0}}
+</style>
+<section class="banda" id="parvada"><div class="dentro par"><div><h2>Vuela con tu parvada</h2><p>Familia y amistades en el mismo mapa. Entran con tu invitación, y cada quien decide si comparte su lugar.</p><dl>
+<div><dt>Queden de verse</dt><dd>Alguien propone día, hora y lugar; los demás responden si pueden. La próxima reunión queda en el calendario y en el mapa.</dd></div>
+<div><dt>Lleguen juntos</dt><dd>En el punto de encuentro se abre un juego cuando llegan dos. Mientras más lleguen, más dura.</dd></div>
+<div><dt>Escríbanse sin soltar el manubrio</dt><dd>Dictas el mensaje y dices «envíalo». Va cifrado: nadie fuera de tu parvada lo puede leer.</dd></div>
+<div><dt>Pide ayuda</dt><dd>El botón de S.O.S. les avisa dónde estás o deja el 911 listo para llamar.</dd></div></dl></div>
+<div class="telefonos"><img src="img/reuniones.webp" alt="Calendario de reuniones: domingo 3 de enero a las 8:30 en La fuente" width="780" height="1640"></div></div></section>
+
+<section class="banda" id="tiempo"><div class="dentro par"><div><h2>Calienta, mide tu tiempo y estira</h2><dl>
+<div><dt>Vueltas que se cuentan solas</dt><dd>Pasas por donde empezaste y Ohpatlani te dice cuánto hiciste y cuál fue tu mejor vuelta. También hay cronómetro, temporizador e intervalos.</dd></div>
+<div><dt>Antes y después</dt><dd>Calentamientos y estiramientos para bici, patines, caminar, correr y manejar, con un muñeco que te muestra cómo.</dd></div>
+<div><dt>También en silla de ruedas</dt><dd>Rutinas sentadas y entrenamientos para rodar.</dd></div></dl></div>
+<div class="telefonos"><img src="img/vueltas.webp" alt="Cronómetro con tres vueltas; la segunda, de 2:03.7, es la mejor" width="780" height="1640"></div></div></section>
+
+<style>
+#ajolotes{background:linear-gradient(#0a5a75,#084a62)}.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:34px;border-radius:30px;overflow:hidden}.dos div{padding:clamp(18px,4vw,44px)}
 .dos img{height:clamp(150px,26vw,300px);width:auto;margin:0 auto 18px}.dia{background:#bfe6f2;color:#06222f}.noche{background:#101a4a}.dos p{margin-bottom:0}
 @media(max-width:560px){.dos{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -49,21 +68,21 @@ dl{margin:26px 0 0;display:grid;gap:20px}dt{font-weight:600;font-size:21px}dd{ma
 #compartir{background:linear-gradient(#084a62,var(--hondo))}.postal{border-radius:24px;max-width:330px;margin:auto;transform:rotate(-2.5deg)}
 .pegas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;max-width:440px}
 </style>
-<section class="banda" id="compartir"><div class="dentro par"><img class="postal" src="img/postal.webp" alt="Postal de un vuelo de 12.4 kilómetros con la frase: Volé 12 km y solo me quejé 8" width="780" height="976"><div><h2>Hecha para presumirla</h2><p>Al terminar, tu ajolote te da una postal. También puedes retar a tus amigos: gana la distancia, nunca la velocidad.</p><p>Y trae 15 stickers para WhatsApp.</p><div class="pegas" id="pegas"></div></div></div></section>
+<section class="banda" id="compartir"><div class="dentro par"><img class="postal" src="img/postal.webp" alt="Postal de un vuelo de 12.4 kilómetros con la frase: Volé 12 km y solo me quejé 8" width="780" height="976"><div><h2>Hecha para presumirla</h2><p>Al terminar, tu ajolote te da una postal. También puedes retar a tus amigos: gana la distancia, nunca la velocidad.</p><p>Y trae 42 stickers para WhatsApp, con los ajolotes en bici, moto, patines y hasta corriendo.</p><div class="pegas" id="pegas"></div></div></div></section>
 
 <style>
 #cuida{background:#ffb02e;color:#241500}#cuida ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px 40px;padding:0;margin:28px 0 0;list-style:none}#cuida b{display:block;font-weight:600;font-size:21px}
 footer{padding:44px max(5vw,18px) 60px}footer .dentro{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:baseline}footer p{flex:1 1 300px;margin:0;color:var(--suave)}footer a{padding:10px 0}
 </style>
-<section class="banda" id="cuida"><div class="dentro"><h2>Tus datos se quedan en tu celular</h2><ul><li><b>Sin cuenta</b>No pide registrarte ni crear contraseñas.</li><li><b>Sin anuncios</b>No hay publicidad ni rastreadores.</li><li><b>Lo tuyo no nos llega</b>Ni tus vuelos ni tu peso. Si compartes tu lugar con tu parvada, viaja cifrado. En el <a href="privacidad.html">aviso de privacidad</a> decimos qué servicios se usan.</li></ul></div></section>
+<section class="banda" id="cuida"><div class="dentro"><h2>Tus datos se quedan en tu celular</h2><ul><li><b>Sin cuenta</b>No pide registrarte ni crear contraseñas.</li><li><b>Sin anuncios</b>No hay publicidad ni rastreadores.</li><li><b>Lo tuyo no nos llega</b>Ni tus vuelos ni tu peso. Lo que compartes con tu parvada viaja cifrado: ni nosotros podemos leerlo. En el <a href="privacidad.html">aviso de privacidad</a> decimos qué servicios se usan.</li></ul></div></section>
 <section class="banda" style="background:var(--hondo)"><div class="dentro"><h2>El canal es un juego. Los ajolotes, no.</h2><p>El ajolote de Xochimilco está en peligro crítico de extinción en la naturaleza. El Instituto de Biología de la UNAM tiene una campaña para ayudarlo. Ohpatlani no recibe nada de esos donativos.</p><p><a href="https://www.ib.unam.mx/ib/adopta-axolotl/">Conoce AdoptAxolotl, de la UNAM</a></p></div></section>
 </main>
-<footer style="background:#041f2c"><div class="dentro"><p>Ohpatlani es un proyecto de Instituto Quimera, hecho en Puebla, México.</p><a href="https://quimerac3.github.io/">Instituto Quimera</a><a href="privacidad.html">Aviso de privacidad</a><a href="mailto:contacto@institutoquimera.mx">contacto@institutoquimera.mx</a></div></footer>
+<footer style="background:#041f2c"><div class="dentro"><p>Ohpatlani es un proyecto de Instituto Quimera, creado en Puebla, México.</p><a href="https://institutoquimera.mx/">Instituto Quimera</a><a href="privacidad.html">Aviso de privacidad</a><a href="mailto:contacto@institutoquimera.mx">contacto@institutoquimera.mx</a></div></footer>
 <script>{
 const E=[['0 km','Así empieza: turbio y con basura. Lo bueno es que nunca se vuelve a ensuciar, porque descansar no se castiga.'],['6 km','Se fue la basura y ya hay plantas. Ahí pegan sus huevos los ajolotes.'],['25 km','Llegó el primer ajolotito, y los ahuejotes sostienen la orilla con sus raíces.'],['60 km','Mariposas de día, luciérnagas de noche y una chinampa con cempasúchil.'],['110 km','El agua ya está clara. Hay acociles en el fondo y pasa una trajinera.'],['270 km','Más ajolotitos, y una garza que viene donde el agua le da de comer.'],['500 km','Noche de fiesta: el canal brilla gracias a ti.']];
 const c=document.getElementById('canal'),r=document.getElementById('km');
 c.innerHTML=E.map((_,i)=>`<img src="img/canal${i}.webp" alt="" ${i==4?'class="ve"':''}>`).join('');
 const v=()=>{const n=+r.value;[...c.children].forEach((x,i)=>x.classList.toggle('ve',i==n));document.body.classList.toggle('noche-ya',n==6);document.getElementById('cuanto').textContent=E[n][0];document.getElementById('dato').textContent=E[n][1];r.setAttribute('aria-valuetext',E[n][0])};
 r.addEventListener('input',v);v();
-document.getElementById('pegas').innerHTML=[[1,'¡A volar!'],[8,'Yo no fui'],[3,'¿Ya llegamos?'],[5,'Me rindo…'],[2,'¡Ya llegué!'],[10,'¡Te reto!']].map(([n,t])=>`<img src="img/s${n}.webp" alt="Sticker: ${t}" width="320" height="320">`).join('');
+document.getElementById('pegas').innerHTML=[['s1','¡A volar!'],['r03','Voy en friega'],['s3','¿Ya llegamos?'],['r11','Ahí les voy'],['s8','Yo no fui'],['r13','Me caigo con estilo']].map(([n,t])=>`<img src="img/${n}.webp" alt="Sticker: ${t}" width="320" height="320">`).join('');
 }</script></body></html>
