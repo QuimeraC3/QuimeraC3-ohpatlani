@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Ohpatlani: your command center for flying by bike, on foot and on wheels</title>
+<link rel="canonical" href="https://ohpatlani.institutoquimera.mx/en/"><link rel="alternate" hreflang="es" href="https://ohpatlani.institutoquimera.mx/"><link rel="alternate" hreflang="en" href="https://ohpatlani.institutoquimera.mx/en/"><link rel="alternate" hreflang="pt" href="https://ohpatlani.institutoquimera.mx/pt/"><link rel="alternate" hreflang="x-default" href="https://ohpatlani.institutoquimera.mx/">
+<meta name="claude:search" content="Home page of Ohpatlani, a Mexican app for getting around by bike, on foot, by skateboard and more, with two axolotl mascots.">
+<meta name="description" content="Your command center for flying by bike, by skateboard, on foot and on almost anything with wheels. Created in Mexico. It listens, looks after you and makes you laugh.">
+<meta property="og:title" content="Ohpatlani"><meta property="og:description" content="Your command center for flying by bike, on foot and on almost anything with wheels. Every kilometer cleans a Xochimilco canal."><meta property="og:image" content="https://ohpatlani.institutoquimera.mx/img/portada.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:type" content="website"><meta property="og:url" content="https://ohpatlani.institutoquimera.mx/en/"><meta property="og:locale" content="en_US">
+<link rel="icon" href="../img/na.webp"><link rel="stylesheet" href="../estilo.css"></head><body>
+<style>
+.cielo{background:#70c4ee;color:#06222f;transition:background .7s,color .7s}.noche-ya .cielo{background:#0b1238;color:#fff}
+nav{display:flex;gap:2px 18px;align-items:center;flex-wrap:wrap;padding:14px max(5vw,18px);max-width:1290px;margin:auto}
+nav b{font-size:24px;font-weight:600;margin-right:auto}@media(max-width:480px){nav b{flex:1 0 100%}}nav a{padding:10px 0;font-size:16px;text-decoration:none}nav a:hover{text-decoration:underline}.lenguas{display:flex;gap:14px}.lenguas [aria-current]{padding:10px 0;font-size:16px;font-weight:600;border-bottom:3px solid}
+.inicio{padding:clamp(14px,3vw,36px) max(5vw,18px) 20px;max-width:1290px;margin:auto}
+h1{font-size:clamp(38px,7vw,72px);max-width:13ch}.inicio p{font-size:clamp(18px,2.2vw,22px);max-width:44ch;margin:.7em 0 0}
+.canal{position:relative;height:clamp(380px,58vw,740px);overflow:hidden;background:#0b6e8e}
+.canal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%;opacity:0;transition:opacity .7s}.canal img.ve{opacity:1}
+.mando{background:var(--agua);padding:22px max(5vw,18px) 34px}.mando>div{max-width:1180px;margin:auto;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;align-items:end}
+.mando label{font-size:19px;font-weight:600}.mando output{font-size:clamp(32px,6vw,52px);font-weight:600;line-height:1;color:var(--flor);text-align:right}
+.mando input{grid-column:1/-1;width:100%;height:44px;accent-color:var(--flor)}.mando p{grid-column:1/-1;margin:0;min-height:3.1em}
+</style>
+<header class="cielo"><nav><b>Ohpatlani</b><a href="#que-hace">What it does</a><a href="#parvada">Your flock</a><a href="#acceso">Accessibility</a><a href="#ajolotes">The axolotls</a><a href="privacidad.html">Privacy</a><span class="lenguas"><a href="../" hreflang="es" lang="es">Español</a><span aria-current="page">English</span><a href="../pt/" hreflang="pt" lang="pt">Português</a></span></nav>
+<div class="inicio"><h1>Every kilometer you travel cleans a canal</h1><p>Ohpatlani is your command center for flying by bike, by skateboard, on foot and on almost anything with wheels. Created in Mexico, it listens, looks after you and makes you laugh. Coming soon to Google Play.</p></div></header>
+<main>
+<div class="canal" id="canal" role="img" aria-label="Illustrated Xochimilco canal that clears up with every kilometer"></div>
+<div class="mando"><div><label for="km">Move the slider and watch your canal</label><output id="cuanto" for="km">110 km</output><input id="km" type="range" min="0" max="6" step="1" value="4"><p id="dato"></p></div></div>
+
+<style>
+#que-hace{background:linear-gradient(var(--agua),#084a62)}.par{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(28px,5vw,72px);align-items:center}
+.telefonos{display:flex;gap:5%;justify-content:center}.telefonos img{width:46%;max-width:270px;border-radius:26px;box-shadow:0 14px 0 #052836}.telefonos img+img{margin-top:54px}
+dl{margin:26px 0 0;display:grid;gap:20px}dt{font-weight:600;font-size:21px}dd{margin:2px 0 0;color:var(--suave);max-width:52ch}
+@media(max-width:760px){.par{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="banda" id="que-hace"><div class="dentro par"><div><h2>A dashboard you run with your voice</h2><dl>
+<div><dt>Hands on the handlebar</dt><dd>Say “Ohpatlani, take me home” or “how far have I gone”. It also tells you when you're going too fast or when it's time to drink water.</dd></div>
+<div><dt>For everything that moves you</dt><dd>Walking, running, bikes, skateboards, skates, scooters, wheelchairs, motorcycles, cars and public transit.</dd></div>
+<div><dt>It teaches you</dt><dd>Which gear to use on a climb, beginner lessons for each vehicle and what protective gear to wear.</dd></div>
+<div><dt>Lets people know you made it</dt><dd>It writes the WhatsApp message for whoever is waiting. You just send it.</dd></div>
+<div><dt>Speaks English, Spanish and Portuguese</dt><dd>Switch languages whenever you like, for voice commands too.</dd></div>
+<div><dt>Coming soon to your car screen</dt><dd>We're working on the Android Auto version: routes, saved places and directions in the voice you chose.</dd></div></dl></div>
+<div class="telefonos"><img src="img/bici.webp" alt="Bike dashboard: speed, suggested chainring and gear, distance, time and S.O.S. button" width="780" height="1600"><img src="img/sendero.webp" alt="Walking dashboard with pace, distance and calories" width="780" height="1600"></div></div></section>
+
+<style>
+#parvada{background:#084a62}#parvada .telefonos{order:-1}#tiempo{background:#0a5a75}
+@media(max-width:760px){#parvada .telefonos{order:0}}
+</style>
+<section class="banda" id="parvada"><div class="dentro par"><div><h2>Fly with your flock</h2><p>Family and friends on the same map. They join with your invitation, and each person decides whether to share their location.</p><dl>
+<div><dt>Plan to meet up</dt><dd>Someone suggests a day, time and place; the others say if they can make it. The next meetup shows up on the calendar and the map.</dd></div>
+<div><dt>Get there together</dt><dd>A game opens at the meeting point when two people arrive. The more who show up, the longer it lasts.</dd></div>
+<div><dt>Message without letting go of the handlebar</dt><dd>Dictate the message and say “send it”. It's encrypted: no one outside your flock can read it.</dd></div>
+<div><dt>Get help</dt><dd>The S.O.S. button tells them where you are or gets the emergency number ready to call.</dd></div></dl></div>
+<div class="telefonos"><img src="img/reuniones.webp" alt="Meetup calendar: Sunday, January 3 at 8:30 at The fountain" width="780" height="1600"></div></div></section>
+
+<section class="banda" id="tiempo"><div class="dentro par"><div><h2>Warm up, time yourself and stretch</h2><dl>
+<div><dt>Laps that count themselves</dt><dd>Pass the spot where you started and Ohpatlani tells you your time and your best lap. There's also a stopwatch, a timer and intervals.</dd></div>
+<div><dt>Before and after</dt><dd>Warm-ups and stretches for biking, skating, walking, running and driving, with a figure that shows you how.</dd></div>
+<div><dt>In a wheelchair, too</dt><dd>Seated routines and rolling workouts.</dd></div></dl></div>
+<div class="telefonos"><img src="img/vueltas.webp" alt="Stopwatch with three laps; the second, 2:03.7, is the best" width="780" height="1600"></div></div></section>
+
+<style>
+#acceso{background:#fbf3df;color:#241500}#acceso dd{color:#5a4526}#acceso .telefonos img{box-shadow:0 14px 0 #e0cfa6}
+</style>
+<section class="banda" id="acceso"><div class="dentro par"><div><h2>Made for more people</h2><p>Turn it all on in Settings, Accessibility.</p><dl>
+<div><dt>Simple mode</dt><dd>Four giant buttons: go out, go home, call and get help. For older adults and people with intellectual or motor disabilities.</dd></div>
+<div><dt>Deaf people</dt><dd>Each alert has its own vibration and a sign that fills the screen. There's also a screen for asking for help without speaking.</dd></div>
+<div><dt>Color blindness</dt><dd>Palettes that keep alerts clear without relying on red and green.</dd></div>
+<div><dt>Dyslexia</dt><dd>More space between letters, big arrows at turns, and windows read aloud word by word.</dd></div>
+<div><dt>Blind and low-vision people</dt><dd>It runs by voice and works with TalkBack.</dd></div></dl>
+<p>Want to help us test it? Write to <a href="mailto:contacto@institutoquimera.mx">contacto@institutoquimera.mx</a>.</p></div>
+<div class="telefonos"><img src="img/sencillo.webp" alt="Simple mode: an arrow that says “Turn left, in 50 meters” and four giant buttons" width="780" height="1600"><img src="img/giro.webp" alt="Blue sign filling the screen with an arrow to the right" width="780" height="1600"></div></div></section>
+
+<style>
+#ajolotes{background:linear-gradient(#0a5a75,#084a62)}.dos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:34px;border-radius:30px;overflow:hidden}.dos div{padding:clamp(18px,4vw,44px)}
+.dos img{height:clamp(150px,26vw,300px);width:auto;margin:0 auto 18px}.dia{background:#bfe6f2;color:#06222f}.noche{background:#101a4a}.dos p{margin-bottom:0}
+@media(max-width:560px){.dos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="banda" id="ajolotes"><div class="dentro"><h2>Two axolotls take turns riding with you</h2><p>They get tired if you don't drink water, tell bad jokes and answer every “are we there yet?”.</p>
+<div class="dos"><div class="dia"><img src="../img/ona.webp" alt="Chipehua Óol, a dark axolotl, smiling"><h3>Chipehua Óol, by day</h3><p>Dark like wild axolotls. His name blends Nahuatl and Maya, and to us it means “pure spirit”.</p></div>
+<div class="noche"><img src="../img/na.webp" alt="Xibalbá, a pink axolotl with red gills, smiling"><h3>Xibalbá, by night</h3><p>Leucistic, pale with red gills, so you can spot him in the dark. He's named after the Maya underworld.</p></div></div></div></section>
+
+<style>
+#compartir{background:linear-gradient(#084a62,var(--hondo))}.postal{border-radius:24px;max-width:330px;margin:auto;transform:rotate(-2.5deg)}
+.pegas{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px;max-width:440px}
+</style>
+<section class="banda" id="compartir"><div class="dentro par"><img class="postal" src="img/postal.webp" alt="Postcard of a 12.4 kilometer flight that says: I flew 12 km and only complained for 8" width="780" height="976"><div><h2>Made to show off</h2><p>When you finish, your axolotl gives you a postcard. You can also challenge your friends: distance wins, never speed.</p><p>And it comes with 42 WhatsApp stickers of the axolotls on bikes, motorcycles, skates and even running.</p><div class="pegas" id="pegas"></div></div></div></section>
+
+<style>
+#cuida{background:#ffb02e;color:#241500}#cuida ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:22px 40px;padding:0;margin:28px 0 0;list-style:none}#cuida b{display:block;font-weight:600;font-size:21px}
+footer{padding:44px max(5vw,18px) 60px}footer .dentro{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:baseline}footer p{flex:1 1 300px;margin:0;color:var(--suave)}footer a{padding:10px 0}
+</style>
+<section class="banda" id="cuida"><div class="dentro"><h2>Your data stays on your phone</h2><ul><li><b>No account</b>No sign-up, no passwords.</li><li><b>No ads</b>No advertising and no trackers.</li><li><b>What's yours doesn't reach us</b>Not your flights, not your weight. What you share with your flock travels encrypted: not even we can read it. Our <a href="privacidad.html">privacy notice</a> lists the services the app uses.</li></ul></div></section>
+<section class="banda" style="background:var(--hondo)"><div class="dentro"><h2>The canal is a game. The axolotls aren't.</h2><p>The Xochimilco axolotl is critically endangered in the wild. The Institute of Biology at UNAM, Mexico's national university, runs a campaign to help it. Ohpatlani receives none of those donations.</p><p><a href="https://www.ib.unam.mx/ib/adopta-axolotl/">Visit AdoptAxolotl, by UNAM (in Spanish)</a></p></div></section>
+</main>
+<footer style="background:#041f2c"><div class="dentro"><p>Ohpatlani is a project by Instituto Quimera, created in Puebla, Mexico.</p><a href="https://institutoquimera.mx/">Instituto Quimera</a><a href="privacidad.html">Privacy notice</a><a href="condiciones.html">Terms of use</a><a href="mailto:contacto@institutoquimera.mx">contacto@institutoquimera.mx</a></div></footer>
+<script>{
+const E=[['0 km','This is how it starts: murky and full of trash. The good news is it never gets dirty again, because rest is never punished.'],['6 km','The trash is gone and plants have grown. Axolotls lay their eggs there.'],['25 km','The first baby axolotl is here, and ahuejote willows hold the bank with their roots.'],['60 km','Butterflies by day, fireflies by night and a chinampa garden full of marigolds.'],['110 km','The water is clear now. There are crayfish on the bottom and a trajinera boat goes by.'],['270 km','More baby axolotls, and a heron that comes where the water feeds it.'],['500 km','Party night: the canal glows thanks to you.']];
+const c=document.getElementById('canal'),r=document.getElementById('km');
+c.innerHTML=E.map((_,i)=>`<img src="../img/canal${i}.webp" alt="" ${i==4?'class="ve"':''}>`).join('');
+const v=()=>{const n=+r.value;[...c.children].forEach((x,i)=>x.classList.toggle('ve',i==n));document.body.classList.toggle('noche-ya',n==6);document.getElementById('cuanto').textContent=E[n][0];document.getElementById('dato').textContent=E[n][1];r.setAttribute('aria-valuetext',E[n][0])};
+r.addEventListener('input',v);v();
+document.getElementById('pegas').innerHTML=[['s1',"Let's fly!"],['r03','Zooming!'],['s3','Are we there yet?'],['r11','Here I come'],['s8',"It wasn't me"],['r13','I fall with style']].map(([n,t])=>`<img src="img/${n}.webp" alt="Sticker: ${t}" width="320" height="320">`).join('');
+}</script></body></html>
